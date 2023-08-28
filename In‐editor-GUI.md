@@ -1,4 +1,4 @@
-With the `imgui-godot-native` plugin installed, you can create tool scripts that draw ImGui windows in the editor.
+With the `imgui-godot-native` plugin installed and enabled, you can create tool scripts that draw ImGui windows in the editor.
 
 Call `ImGuiGD.ToolInit()` in your `_Ready` method, then just draw your GUI as usual in `_Process`. See [MyTool.cs](https://github.com/pkdawson/imgui-godot/blob/gdext/src/MyTool.cs) for an example.
 
