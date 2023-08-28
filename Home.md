@@ -2,10 +2,10 @@
 
 There are two plugins now: `imgui-godot` is always required, `imgui-godot-native` is optional and adds several features.
 
-| Plugin | Details |
-|--------|---------|
-| imgui-godot | Always required<br>Pure C# (with a little GDScript)<br>Supports C# only |
-| imgui-godot-native | Optional<br>Native binaries (Windows x64, macOS universal, Linux x86-64)<br>Adds support for [[GDScript]] and [[C++]]<br>FreeType<br>[[In‐editor GUI]]<br>Better performance? |
+| Plugin | Engine | Details |
+|--------|--------|---------|
+| imgui-godot | Godot 4.0+ | Always required<br>Pure C# (with a little GDScript)<br>Supports C# only |
+| imgui-godot-native | Godot 4.1+ | Optional<br>Native binaries (Windows x64, macOS universal, Linux x86-64)<br>Adds support for [[GDScript]] and [[C++]]<br>FreeType<br>[[In‐editor GUI]]<br>Better performance? |
 
 `imgui-godot` alone will have some forward compatibility with newer versions of ImGui.NET, until there's a breaking change.
 
