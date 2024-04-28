@@ -5,7 +5,7 @@ There are two ways to use imgui-godot: with a GDExtension, or pure C#.
 | Package | Engine | Details |
 |---------|--------|---------|
 | csharp-only | Godot 4.2+ | Pure C# (with a little GDScript)<br>Supports C# only |
-| GDExtension | Godot 4.2+ | Native binaries (Windows x64, macOS universal, Linux x86-64)<br>Adds support for [[GDScript]] and [[C++]]<br>FreeType font rendering<br>[[In‐editor GUI]]<br>Better performance? |
+| GDExtension | Godot 4.2+ | Native binaries (Windows x64, macOS universal, Linux x86-64)<br>Adds support for [[GDScript]] and [C++](https://github.com/pkdawson/imgui-godot/wiki/CPlusPlus)<br>FreeType font rendering<br>[[In‐editor GUI]]<br>Better performance? |
 
 The C# implementation will have some forward compatibility with newer versions of ImGui.NET, until there's a breaking change.
 
