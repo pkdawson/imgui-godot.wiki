@@ -1,8 +1,8 @@
-With the `imgui-godot-native` plugin installed and enabled, you can create tool scripts that draw ImGui windows in the editor.
+With the GDExtension installed and the plugin enabled, you can create tool scripts that draw ImGui windows in the editor.
 
-Call `ImGuiGD.ToolInit()` in your `_Ready` method, then just draw your GUI as usual in `_Process`. See [MyTool.cs](https://github.com/pkdawson/imgui-godot/blob/gdext/src/MyTool.cs) for an example.
+Call `ImGuiGD.ToolInit()` in your `_Ready` method, then just draw your GUI as usual in `_Process`. See [MyTool.cs](https://github.com/pkdawson/imgui-godot/blob/gdext/src/MyTool.cs) for an example. (TODO: fix link after merge)
 
-A tool script's `_Process` method will only be called when it's attached to a node in the current active scene. After attaching the script to a node, you will need to close and reopen the scene. But after that, you can change the code and recompile and the results should be instantly visible.
+A tool script's `_Process` method will only be called when it's attached to a node in the current active scene. After attaching the script to a node, you will need to close and reopen the scene, or save and then reload it with `Scene > Reload Saved Scene`. But after that, you can change the code and recompile and the results should be instantly visible.
 
 If you want a GUI to be visible regardless of which scene is active, one option is to make an [EditorPlugin](https://docs.godotengine.org/en/stable/tutorials/plugins/editor/making_plugins.html).
 
