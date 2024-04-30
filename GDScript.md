@@ -16,4 +16,4 @@ func _process(_delta):
 
 ```
 
-TODO: link example
+* [GdsDemo](https://github.com/pkdawson/imgui-godot/tree/master/doc/examples/GdsDemo)
