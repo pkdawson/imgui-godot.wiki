@@ -1,6 +1,6 @@
 With the GDExtension installed and the plugin enabled, you can create tool scripts that draw ImGui windows in the editor.
 
-Call `ImGuiGD.ToolInit()` in your `_Ready` method, then just draw your GUI as usual in `_Process`. See [MyTool.cs](https://github.com/pkdawson/imgui-godot/blob/gdext/src/MyTool.cs) for an example. (TODO: fix link after merge)
+Call `ImGuiGD.ToolInit()` in your `_Ready` method, then just draw your GUI as usual in `_Process`. See [sprite_tool.gd](https://github.com/pkdawson/imgui-godot/blob/master/doc/examples/ToolScript/sprite_tool.gd) for an example.
 
 A tool script's `_Process` method will only be called when it's attached to a node in the current active scene. After attaching the script to a node, you will need to close and reopen the scene, or save and then reload it with `Scene > Reload Saved Scene`. But after that, you can change the code and recompile and the results should be instantly visible.
 
