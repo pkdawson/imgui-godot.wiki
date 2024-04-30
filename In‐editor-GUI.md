@@ -13,7 +13,7 @@ using ImGuiGodot;
 using ImGuiNET;
 
 [Tool]
-public partial class AnotherTool : Control
+public partial class AnotherTool : Node
 {
     private bool _showImGui = false;
 
