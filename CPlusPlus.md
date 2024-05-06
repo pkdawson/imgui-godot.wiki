@@ -1,3 +1,12 @@
-Compatible with both C++ modules and GDExtensions.
+Compatible with both [C++ modules](https://github.com/pkdawson/imgui-godot/tree/master/doc/examples/Module) and [GDExtensions](https://github.com/pkdawson/imgui-godot/tree/master/doc/examples/GDExt).
 
-TODO: link examples, etc
+You need to:
+* Add `[path to your project]/addons/imgui-godot/include` to your include path
+* Add your own copy of the Dear ImGui sources, using the exact same commit that imgui-godot was built with
+* Build everything with `-DIMGUI_USER_CONFIG="imconfig-godot.h"`
+
+For GDExtension:
+* Call `ImGui::Godot::SyncImGuiPtrs()` in a `_ready()` method or similar, before calling any ImGui function. It is *not* safe to call this in your module initializer.
+
+For modules:
+* Add the macro `IMGUI_GODOT_MODULE_INIT()` in exactly one of your source files. This exports a function that imgui-godot calls to synchronize the ImGui contexts.
