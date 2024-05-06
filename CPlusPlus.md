@@ -7,7 +7,7 @@ You need to:
 
 For GDExtension:
 * Call `ImGui::Godot::SyncImGuiPtrs()` in a `_ready()` method or similar, before calling any ImGui function. It only needs to be called once, but it's safe to do so multiple times.
-* It is *not* safe to call this in your module initializer. (TODO: may be possible in a future version)
+* It is *not* safe to call this in your module initializer.
 
 For modules:
 * Add the macro `IMGUI_GODOT_MODULE_INIT()` in exactly one of your source files. This exports a function that imgui-godot calls to synchronize the ImGui contexts.
