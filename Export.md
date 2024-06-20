@@ -1,7 +1,7 @@
 > [!NOTE]  
 > This page applies to imgui-godot v6.0.0 or later.
 
-There are a number of issues to be aware of when exporting projects. This plugin currently only supports Windows (x64), macOS (x64/arm64), and Linux (x64). For any other platform, all ImGui-related code needs to be disabled.
+There are a few issues to be aware of when exporting projects. This plugin currently only supports Windows (x64), macOS (x64/arm64), and Linux (x64). For any other platform, all ImGui-related code needs to be disabled.
 
 First, you can choose whether to include the addon itself in your export within each preset:
 
