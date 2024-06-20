@@ -38,4 +38,4 @@ ImGui.End();
 
 ## C++
 
-Basically the same thing as C#. Add a define in SCons/CMake.
+Basically the same thing as C#. Add a define in SCons/CMake. Don't include the imgui sources in your release build.
