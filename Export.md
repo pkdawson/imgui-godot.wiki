@@ -7,7 +7,7 @@ First, you can choose whether to include the addon itself in your export within 
 
 ![image](https://github.com/pkdawson/imgui-godot/assets/132955/f3d57bc2-8c97-4747-999f-1df629be1e8e)
 
-Second, you'll need to conditionally disable your own code which calls ImGui.
+Second, you'll need to conditionally disable your own code which calls ImGui if you're exporting without imgui-godot included:
 
 ## GDScript
 
