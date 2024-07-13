@@ -1,4 +1,4 @@
-# imgui-godot 5
+# imgui-godot
 
 There are two ways to use imgui-godot: with a GDExtension, or pure C#.
 
