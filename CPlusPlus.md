@@ -20,4 +20,4 @@ In addition to functioning as an ImGui backend, this plugin is also responsible 
 * Loading fonts
 * Calling NewFrame/EndFrame at the beginning and end of each process step
 
-The context is created early (during `MODULE_INITIALIZATION_LEVEL_SERVERS`), but fonts are loaded after the scene tree is created. If you've configured custom fonts, they can be safely accessed in `io.Fonts.Fonts` in your node's `_ready()` method.
+The context is created early (during `MODULE_INITIALIZATION_LEVEL_SERVERS`), but fonts are loaded after the scene tree is created. If you've configured custom fonts, they can be safely accessed in `io.Fonts->Fonts` in your node's `_ready()` method.
