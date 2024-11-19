@@ -16,4 +16,11 @@ func _process(_delta):
 
 ```
 
+> [!NOTE]
+> When dealing with parameters like this, it's important to use an array variable, because it's the array that will be modified. This doesn't work:
+> ```gdscript
+> # don't do this!
+> ImGui.DragInt("an integer", [an_integer])
+> ```
+
 * [GdsDemo](https://github.com/pkdawson/imgui-godot/tree/master/doc/examples/GdsDemo)
